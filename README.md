@@ -1,9 +1,8 @@
 <!--
   YuYan / allenli178 · profile README
   Concept: an engineering drawing set. I am the machine being drafted —
-  sheet 00 title block, fig.1 the subject, fig.2 materials, fig.4 work in progress.
-  Every visual is hand-written SVG in ./assets/ (header · subject · materials · end);
-  the WORK IN PROGRESS sheet is generated from the GitHub API by .github/workflows/wip.yml.
+  sheet 00 cover, fig.1 the subject, fig.2 materials.
+  Every visual is hand-written SVG in ./assets/ (header · subject · materials · end).
   Third-party bits: shields.io badges + GitHub stats cards. No skillicons (unreliable from CN networks).
 -->
 
@@ -29,14 +28,7 @@
 
 
 
-## `03` WORK IN PROGRESS
-
-<p align="center">
-  <!-- live data: rendered from the GitHub API by .github/workflows/wip.yml, published to the `output` branch -->
-  <img src="https://raw.githubusercontent.com/allenli178/allenli178/output/wip.svg" width="100%" alt="work in progress — real commit activity over the last 30 days" />
-</p>
-
-## `04` FIELD DATA
+## `03` FIELD DATA
 
 <table>
   <tr>
@@ -53,7 +45,7 @@
   <img src="https://streak-stats.demolab.com?user=allenli178&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Streak" />
 </p>
 
-## `05` DISPATCH
+## `04` DISPATCH
 
 <p align="center">
   <a href="mailto:allenli178@qq.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>

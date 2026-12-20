@@ -1,9 +1,0 @@
-{
-  "title": "FIG. 3 — WORK IN PROGRESS",
-  "window_days": 30,
-  "rows": [
-    { "label": "read VLA & world models", "repo": "dive-into-embodied-ai" },
-    { "label": "ship a game in Rust + Bevy", "repo": null },
-    { "label": "tinker: uv · ruff · typer", "repo": "yuyan-skills" }
-  ]
-}
