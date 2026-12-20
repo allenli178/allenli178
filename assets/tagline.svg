@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="teaching machines to see, speak and act — still training myself">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1826"/>
+      <stop offset="1" stop-color="#0d2233"/>
+    </linearGradient>
+    <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fd4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100" fill="none" stroke="#7fd4ff" stroke-opacity="0.035"/>
+      <path d="M100 0H0V100" fill="none" stroke="#7fd4ff" stroke-opacity="0.085"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#7fd4ff" fill-opacity="0.10"/>
+      <path d="M0 0V9" stroke="#7fd4ff" stroke-width="2.4"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .ln { fill: none; stroke: #7fd4ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ln2 { fill: none; stroke: #7fd4ff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .diml { fill: none; stroke: #4d7f9e; stroke-width: 1.5; }
+      .cy { fill: #7fd4ff; }
+      .am { fill: #ffd166; }
+      .tx { fill: #d6ecf7; }
+      .dm { fill: #4d7f9e; }
+    </style>
+  </defs>
+  <rect width="1200" height="140" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="140" rx="16" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1168" height="108" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <text x="44" y="50" class="mono dm" font-size="12" letter-spacing="2">note to self</text>
+
+  <text x="600" y="58" text-anchor="middle" class="mono tx" font-size="24" textLength="576" lengthAdjust="spacing">teaching machines to see, speak and act</text>
+
+  <!-- the sentence, measured -->
+  <g stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M312 75V97M888 75V97"/>
+    <path d="M312 86H888"/>
+    <path d="M322 81L312 86L322 91M878 81L888 86L878 91"/>
+  </g>
+
+  <circle cx="500" cy="110" r="4" fill="#ffd166">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="514" y="115" class="mono am" font-size="15">still training myself</text>
+</svg>

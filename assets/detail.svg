@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="the eye enlarged eight times — one attention head: capacity, focus span, dropout, sleep mode">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1826"/>
+      <stop offset="1" stop-color="#0d2233"/>
+    </linearGradient>
+    <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fd4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100" fill="none" stroke="#7fd4ff" stroke-opacity="0.035"/>
+      <path d="M100 0H0V100" fill="none" stroke="#7fd4ff" stroke-opacity="0.085"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#7fd4ff" fill-opacity="0.10"/>
+      <path d="M0 0V9" stroke="#7fd4ff" stroke-width="2.4"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .ln { fill: none; stroke: #7fd4ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ln2 { fill: none; stroke: #7fd4ff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .diml { fill: none; stroke: #4d7f9e; stroke-width: 1.5; }
+      .cy { fill: #7fd4ff; }
+      .am { fill: #ffd166; }
+      .tx { fill: #d6ecf7; }
+      .dm { fill: #4d7f9e; }
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1168" height="368" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">detail · the eye, enlarged</text>
+  <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">8 times bigger · from the sheet above</text>
+  <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
+
+
+  <!-- eye, enlarged -->
+  <path d="M130 205A120 120 0 1 0 370 205A120 120 0 1 0 130 205Z" class="ln" stroke-dasharray="756.0" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="756.0;756.0;0;0" keyTimes="0;0.0417;0.3750;1" dur="2.4s" fill="freeze"/></path>
+  <path d="M162 205A88 88 0 1 0 338 205A88 88 0 1 0 162 205Z" class="ln2" stroke-dasharray="554.9"><animate attributeName="stroke-dashoffset" values="554.9;554.9;0;0" keyTimes="0;0.1667;0.4583;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3333;0.5000;1" dur="2.4s" fill="freeze"/>
+    <circle cx="250" cy="205" r="88" fill="url(#hatch)" stroke="none"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0;-14 0;0 0" dur="8s" repeatCount="indefinite"/>
+      <circle cx="250" cy="205" r="40" fill="#7fd4ff" fill-opacity="0.16" stroke="#7fd4ff" stroke-width="2.5"/>
+      <circle cx="250" cy="205" r="16" fill="#7fd4ff"/>
+      <circle cx="263" cy="192" r="5" fill="#0a1826"/>
+    </g>
+  </g>
+
+  <!-- the part that drops -->
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5000;0.6667;1" dur="2.4s" fill="freeze"/>
+    <path d="M262.4 167.0L277.2 121.3A88 88 0 0 1 333.7 177.8L288.0 192.6A40 40 0 0 0 262.4 167.0Z" fill="#0a1826" stroke="#7fd4ff" stroke-width="2" stroke-dasharray="7 6">
+      <animate attributeName="opacity" values="1;1;0.18;1" keyTimes="0;0.55;0.7;1" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M295.3 159.7L404 128H416" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-opacity="0.8"/>
+    <circle cx="295.3" cy="159.7" r="4" fill="#ffd166"/>
+    <text x="424" y="133" class="mono am" font-size="15">drops here</text>
+  </g>
+
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5417;0.7500;1" dur="2.4s" fill="freeze"/><path d="M130 341V363M370 341V363" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M130 352H370" stroke="#ffd166" stroke-width="1.5" fill="none"/><path d="M140 347L130 352L140 357M360 347L370 352L360 357" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="250.0" y="378" text-anchor="middle" class="mono am" font-size="14">&#216; 40 mm &#183; 1 attention head</text></g>
+
+
+  <!-- spec -->
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4167;0.5833;1" dur="2.4s" fill="freeze"/>
+    <text x="560" y="112" class="mono am" font-size="13" letter-spacing="2.5">ZOOMED IN</text>
+    <text x="560" y="148" class="mono cy" font-size="28" font-weight="700" letter-spacing="1.5">ATTENTION HEAD</text>
+    <path d="M560 176H1140" class="diml" stroke-opacity="0.45"/>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5833;0.7917;1" dur="2.4s" fill="freeze"/>
+    <text x="560" y="214" class="mono am" font-size="15" letter-spacing="1.5">CAPACITY</text>
+    <text x="790" y="214" class="mono tx" font-size="17">1 paper at a time</text>
+    <path d="M560 230H1140" stroke="#21262d" stroke-width="1.5" stroke-dasharray="3 7" fill="none"/>
+    <text x="560" y="254" class="mono am" font-size="15" letter-spacing="1.5">FOCUS SPAN</text>
+    <text x="790" y="254" class="mono tx" font-size="17">4 h, then it drops</text>
+    <path d="M560 270H1140" stroke="#21262d" stroke-width="1.5" stroke-dasharray="3 7" fill="none"/>
+    <text x="560" y="294" class="mono am" font-size="15" letter-spacing="1.5">DROPOUT</text>
+    <text x="790" y="294" class="mono tx" font-size="17">unplanned</text>
+    <path d="M560 310H1140" stroke="#21262d" stroke-width="1.5" stroke-dasharray="3 7" fill="none"/>
+    <text x="560" y="334" class="mono am" font-size="15" letter-spacing="1.5">SLEEP MODE</text>
+    <text x="790" y="334" class="mono tx" font-size="17">never fully reached</text>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7917;0.9583;1" dur="2.4s" fill="freeze"/>
+    <text x="560" y="376" class="mono dm" font-size="14">note — measured on a Monday; the numbers are optimistic.</text>
+  </g>
+</svg>

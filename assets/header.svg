@@ -30,7 +30,7 @@
   <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
   <rect x="16" y="16" width="1168" height="368" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
-  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">SHEET 00 — COVER</text>
+  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">the short version</text>
   <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">profile · allenli178</text>
   <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
 
@@ -48,12 +48,12 @@
     <rect x="44" y="274" width="280" height="84"/>
     <path d="M184 274V358M44 316H324"/>
   </g>
-  <text x="56" y="292" class="mono dm" font-size="10" letter-spacing="1.5">SHEET</text>
-  <text x="56" y="309" class="mono cy" font-size="14">00 / 05</text>
-  <text x="196" y="292" class="mono dm" font-size="10" letter-spacing="1.5">DRAWN BY</text>
+  <text x="56" y="292" class="mono dm" font-size="10" letter-spacing="1.5">DRAWN</text>
+  <text x="56" y="309" class="mono cy" font-size="14">by hand</text>
+  <text x="196" y="292" class="mono dm" font-size="10" letter-spacing="1.5">BY</text>
   <text x="196" y="309" class="mono cy" font-size="14">YuYan</text>
-  <text x="56" y="334" class="mono dm" font-size="10" letter-spacing="1.5">REV</text>
-  <text x="56" y="351" class="mono cy" font-size="14">0.42</text>
+  <text x="56" y="334" class="mono dm" font-size="10" letter-spacing="1.5">FUEL</text>
+  <text x="56" y="351" class="mono cy" font-size="14">coffee</text>
   <text x="196" y="334" class="mono dm" font-size="10" letter-spacing="1.5">STATUS</text>
   <text x="196" y="351" class="mono cy" font-size="14">pretraining</text>
   <circle cx="298" cy="346" r="4" fill="#ffd166">
