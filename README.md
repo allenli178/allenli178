@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/detail.svg" width="100%" alt="the eye enlarged eight times — one attention head: capacity, focus span, dropout, sleep mode" />
+  <img src="./assets/detail.svg" width="100%" alt="the gripper enlarged eight times — holds one mug, precision plus or minus one TODO, releases at the worst moment, shipped pending review" />
 </p>
 
 <p align="center">
