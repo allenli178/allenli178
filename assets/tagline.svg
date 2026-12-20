@@ -28,6 +28,10 @@
   <rect width="1200" height="200" rx="16" fill="url(#grid)"/>
   <rect x="16" y="16" width="1168" height="168" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
 
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M26 40V26H40"/><path d="M1174 40V26H1160"/>
+    <path d="M26 160V174H40"/><path d="M1174 160V174H1160"/>
+  </g>
   <text x="44" y="48" class="mono dm" font-size="12" letter-spacing="2">note to self</text>
   <text x="1156" y="48" text-anchor="end" class="mono dm" font-size="12" letter-spacing="2">measured twice</text>
 

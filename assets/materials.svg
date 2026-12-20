@@ -30,6 +30,10 @@
   <rect width="1200" height="330" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="330" rx="16" fill="url(#grid)"/>
   <rect x="16" y="16" width="1168" height="298" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M26 40V26H40"/><path d="M1174 40V26H1160"/>
+    <path d="M26 290V304H40"/><path d="M1174 290V304H1160"/>
+  </g>
   <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">materials</text>
   <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">what's on the bench</text>
   <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
@@ -81,5 +85,10 @@
     <text x="1025" y="258" text-anchor="middle" class="mono dm" font-size="13">newest in the shop</text>
   </g>
 
+  <!-- the bench lights up one material at a time -->
+  <rect x="60" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="2.4s" repeatCount="indefinite"/></rect>
+  <rect x="340" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="3.7s" repeatCount="indefinite"/></rect>
+  <rect x="620" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="5.0s" repeatCount="indefinite"/></rect>
+  <rect x="900" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="6.3s" repeatCount="indefinite"/></rect>
   <text x="60" y="304" class="mono dm" font-size="14">all four in active use · none of them borrowed</text>
 </svg>

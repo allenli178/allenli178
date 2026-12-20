@@ -26,10 +26,15 @@
       .tx { fill: #d6ecf7; }
       .dm { fill: #4d7f9e; }
     </style>
+    <clipPath id="panel"><rect width="1200" height="400" rx="16"/></clipPath>
   </defs>
   <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
   <rect x="16" y="16" width="1168" height="368" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M26 40V26H40"/><path d="M1174 40V26H1160"/>
+    <path d="M26 360V374H40"/><path d="M1174 360V374H1160"/>
+  </g>
   <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">the short version</text>
   <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">profile · allenli178</text>
   <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
@@ -62,6 +67,12 @@
   <text x="196" y="309" class="mono cy" font-size="14">YuYan</text>
   <text x="56" y="334" class="mono dm" font-size="10" letter-spacing="1.5">FUEL</text>
   <text x="56" y="351" class="mono cy" font-size="14">coffee</text>
+  <g transform="translate(122 332)" fill="none" stroke="#7fd4ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 2h17v9a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6z"/>
+    <path d="M17 4h2.5a3.4 3.4 0 0 1 0 6.8H17"/>
+    <path d="M5 -3q2.6 -2.6 0 -5.2t0 -5.2" stroke="#ffd166" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -3" dur="2.6s" repeatCount="indefinite"/></path>
+    <path d="M11 -3q2.6 -2.6 0 -5.2t0 -5.2" stroke="#ffd166" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -3" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/></path>
+  </g>
   <text x="196" y="334" class="mono dm" font-size="10" letter-spacing="1.5">STATUS</text>
   <text x="196" y="351" class="mono cy" font-size="14">pretraining</text>
   <circle cx="298" cy="346" r="4" fill="#ffd166">
@@ -73,19 +84,19 @@
   <!-- right: research route -->
   <path d="M444 190A56 56 0 1 0 556 190A56 56 0 1 0 444 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.0625;0.3125;1" dur="2.4s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2292;0.3958;1" dur="2.4s" fill="freeze"/>
-    <text x="500" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SPEAK</text>
+    <text x="500" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SPEAK<animate attributeName="opacity" values="1;0.4;1" dur="2.7s" begin="0s" repeatCount="indefinite"/></text>
     <text x="500" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">TOKENS</text>
     <text x="500" y="308" text-anchor="middle" class="mono dm" font-size="14">large language models</text>
   </g>
   <path d="M714 190A56 56 0 1 0 826 190A56 56 0 1 0 714 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.1875;0.4375;1" dur="2.4s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3542;0.5208;1" dur="2.4s" fill="freeze"/>
-    <text x="770" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SEE</text>
+    <text x="770" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SEE<animate attributeName="opacity" values="1;0.4;1" dur="2.7s" begin="0.9s" repeatCount="indefinite"/></text>
     <text x="770" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">PIXELS</text>
     <text x="770" y="308" text-anchor="middle" class="mono dm" font-size="14">multimodal</text>
   </g>
   <path d="M984 190A56 56 0 1 0 1096 190A56 56 0 1 0 984 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.3125;0.5625;1" dur="2.4s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4792;0.6458;1" dur="2.4s" fill="freeze"/>
-    <text x="1040" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">ACT</text>
+    <text x="1040" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">ACT<animate attributeName="opacity" values="1;0.4;1" dur="2.7s" begin="1.8s" repeatCount="indefinite"/></text>
     <text x="1040" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">ACTIONS</text>
     <text x="1040" y="308" text-anchor="middle" class="mono dm" font-size="14">embodied AI</text>
   </g>
@@ -134,4 +145,9 @@
 
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6250;0.8333;1" dur="2.4s" fill="freeze"/><path d="M444 319V341M1096 319V341" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M444 330H1096" stroke="#ffd166" stroke-width="1.5" fill="none"/><path d="M454 325L444 330L454 335M1086 325L1096 330L1086 335" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="770.0" y="356" text-anchor="middle" class="mono am" font-size="14">research route · 3 modalities · 1 grad student</text></g>
 
+  <g clip-path="url(#panel)">
+    <rect x="-360" y="-120" width="240" height="640" fill="url(#sweep)" transform="rotate(14 600 200)">
+      <animate attributeName="x" values="-360;1360" dur="11s" begin="2.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>
