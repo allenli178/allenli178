@@ -17,9 +17,7 @@
   <img src="./assets/subject.svg" width="100%" alt="the subject — perception, language, action, with a few redline notes" />
 </p>
 
-<p align="center">
-  <img src="./assets/detail.svg" width="100%" alt="the gripper enlarged eight times — holds one mug, precision plus or minus one TODO, releases at the worst moment, shipped pending review" />
-</p>
+
 
 <p align="center">
   <img src="./assets/materials.svg" width="100%" alt="materials — Rust, Python, TypeScript, Cangjie" />

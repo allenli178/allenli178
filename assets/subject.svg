@@ -25,6 +25,8 @@
       .am { fill: #ffd166; }
       .tx { fill: #d6ecf7; }
       .dm { fill: #4d7f9e; }
+      .red { fill: none; stroke: #ff6b6b; stroke-linecap: round; stroke-linejoin: round; }
+      .redt { fill: #ff6b6b; font-style: italic; }
     </style>
   </defs>
   <rect width="1200" height="660" rx="16" fill="url(#bg)"/>
@@ -158,20 +160,35 @@
   </g>
   <!-- redline markups: reviewer's pencil, added after the sheet was drawn -->
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.8333;0.9583;1" dur="3.6s" fill="freeze"/>
-    <path d="M140 466C140 432 206 430 204 466C206 500 138 504 140 462" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M146 408C144 416 146 422 150 428" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M150 428l-8-6M150 428l6-9" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="102" y="398" class="mono" font-size="15" fill="#ff6b6b" font-style="italic">zoom in</text>
-    <path d="M102 406q7 5 14 0t14 0t14 0t14 0" fill="none" stroke="#ff6b6b" stroke-width="1.6" stroke-linecap="round"/>
 
-    <path d="M264 314 A12.7 12.7 0 0 1 289.3 314 A12.7 12.7 0 0 1 314.7 314 A12.7 12.7 0 0 1 340.0 314 A12.7 12.7 0 0 1 365.3 314 A12.7 12.7 0 0 1 390.7 314 A12.7 12.7 0 0 1 416.0 314 A11.8 11.8 0 0 1 416 337.5 A11.8 11.8 0 0 1 416 361.0 A11.8 11.8 0 0 1 416 384.5 A11.8 11.8 0 0 1 416 408.0 A12.7 12.7 0 0 1 390.7 408 A12.7 12.7 0 0 1 365.3 408 A12.7 12.7 0 0 1 340.0 408 A12.7 12.7 0 0 1 314.7 408 A12.7 12.7 0 0 1 289.3 408 A12.7 12.7 0 0 1 264.0 408 A11.8 11.8 0 0 1 264 384.5 A11.8 11.8 0 0 1 264 361.0 A11.8 11.8 0 0 1 264 337.5 A11.8 11.8 0 0 1 264 314.0" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M400 300h46v46z" fill="none" stroke="#ff6b6b" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- antenna: signal check -->
+    <path d="M396 90C391 86 386 82 380 79" class="red" stroke-width="2.4"/>
+    <path d="M380 79l8-4M380 79l6 7" class="red" stroke-width="2.4"/>
+    <text x="400" y="97" class="mono redt" font-size="15" transform="rotate(-2 400 97)">signal: weak</text>
+    <path d="M400 105q7 5 14 0t14 0t14 0t14 0t14 0t14 0t14 0t14 0" class="red" stroke-width="1.5"/>
 
-    <path d="M476 466C476 432 542 430 540 466C542 500 474 504 476 462" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M538 496C544 502 544 508 541 514" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M541 514l-7-7M541 514l7-6" fill="none" stroke="#ff6b6b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="530" y="532" class="mono" font-size="14" fill="#ff6b6b" font-style="italic">TODO: ship it</text>
+    <!-- left gripper: circled twice, the way a reviewer circles things -->
+    <path d="M140 466C140 432 206 430 204 466C206 500 138 504 140 462" class="red" stroke-width="2.6"/>
+    <path d="M137 469C133 428 210 426 208 464C210 504 134 508 136 471" class="red" stroke-width="1.5" stroke-opacity="0.55"/>
+    <path d="M146 408C144 416 146 422 150 428" class="red" stroke-width="2.4"/>
+    <path d="M150 428l-8-6M150 428l6-9" class="red" stroke-width="2.4"/>
+    <text x="102" y="398" class="mono redt" font-size="15" transform="rotate(-2 102 398)">zoom in</text>
+    <path d="M102 406q7 5 14 0t14 0t14 0t14 0" class="red" stroke-width="1.5"/>
 
-    <text x="48" y="634" class="mono" font-size="15" fill="#ff6b6b" font-style="italic" transform="rotate(-1.5 48 634)">checked by: nobody &#183; approved: pending</text>
+    <!-- chest: revision cloud around the loss panel, tagged for fixing -->
+    <g transform="rotate(-1.4 340 361)">
+      <path d="M264 314 A12.7 12.7 0 0 1 289.3 314 A12.7 12.7 0 0 1 314.7 314 A12.7 12.7 0 0 1 340.0 314 A12.7 12.7 0 0 1 365.3 314 A12.7 12.7 0 0 1 390.7 314 A12.7 12.7 0 0 1 416.0 314 A11.8 11.8 0 0 1 416 337.5 A11.8 11.8 0 0 1 416 361.0 A11.8 11.8 0 0 1 416 384.5 A11.8 11.8 0 0 1 416 408.0 A12.7 12.7 0 0 1 390.7 408 A12.7 12.7 0 0 1 365.3 408 A12.7 12.7 0 0 1 340.0 408 A12.7 12.7 0 0 1 314.7 408 A12.7 12.7 0 0 1 289.3 408 A12.7 12.7 0 0 1 264.0 408 A11.8 11.8 0 0 1 264 384.5 A11.8 11.8 0 0 1 264 361.0 A11.8 11.8 0 0 1 264 337.5 A11.8 11.8 0 0 1 264 314.0" class="red" stroke-width="2.6"/>
+    </g>
+    <path d="M424 372H532" class="red" stroke-width="2"/>
+    <text x="540" y="377" class="mono redt" font-size="15" transform="rotate(-1.5 540 377)">needs tuning</text>
+
+    <!-- right gripper: the todo -->
+    <path d="M476 466C476 432 542 430 540 466C542 500 474 504 476 462" class="red" stroke-width="2.6"/>
+    <path d="M473 469C469 428 546 426 544 464C546 504 470 508 472 471" class="red" stroke-width="1.5" stroke-opacity="0.55"/>
+    <path d="M538 496C544 502 544 508 541 514" class="red" stroke-width="2.4"/>
+    <path d="M541 514l-7-7M541 514l7-6" class="red" stroke-width="2.4"/>
+    <text x="530" y="532" class="mono redt" font-size="14" transform="rotate(2 530 532)">TODO: ship it</text>
+
+    <text x="48" y="634" class="mono redt" font-size="15" transform="rotate(-1.5 48 634)">checked by: nobody &#183; approved: pending</text>
   </g>
 </svg>
