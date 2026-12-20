@@ -32,10 +32,6 @@
 </table>
 
 <p align="center">
-  <img src="./assets/field-note.svg" width="100%" alt="notes: the numbers come from github's api, i only drew the frame" />
-</p>
-
-<p align="center">
   <a href="mailto:allenli178@qq.com"><img src="https://img.shields.io/badge/Email-0d2233?style=for-the-badge&logo=gmail&logoColor=ffd166" alt="Email" /></a>
   <a href="https://YOUR-BLOG.example.com"><img src="https://img.shields.io/badge/Blog-0d2233?style=for-the-badge&logo=hashnode&logoColor=ffd166" alt="Blog" /></a>
   <a href="https://github.com/allenli178"><img src="https://img.shields.io/badge/GitHub-0d2233?style=for-the-badge&logo=github&logoColor=ffd166" alt="GitHub" /></a>
