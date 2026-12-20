@@ -1,82 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="note to self: teaching machines to see, speak and act — a checklist where see, speak and act get ticked, and myself keeps unticking itself — still training myself">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="note to self: teaching machines to see, speak and act — still training myself">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1826"/>
       <stop offset="1" stop-color="#0d2233"/>
     </linearGradient>
-    <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#7fd4ff"/>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fd4ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7fd4ff" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#7fd4ff" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
       <path d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100" fill="none" stroke="#7fd4ff" stroke-opacity="0.035"/>
       <path d="M100 0H0V100" fill="none" stroke="#7fd4ff" stroke-opacity="0.085"/>
     </pattern>
-    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="9" height="9" fill="#7fd4ff" fill-opacity="0.10"/>
-      <path d="M0 0V9" stroke="#7fd4ff" stroke-width="2.4"/>
-    </pattern>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-      .ln { fill: none; stroke: #7fd4ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
       .ln2 { fill: none; stroke: #7fd4ff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-      .diml { fill: none; stroke: #4d7f9e; stroke-width: 1.5; }
       .cy { fill: #7fd4ff; }
       .am { fill: #ffd166; }
       .tx { fill: #d6ecf7; }
       .dm { fill: #4d7f9e; }
     </style>
-    <clipPath id="type"><rect x="300" y="62" width="0" height="72"><animate attributeName="width" values="0;610" dur="1.8s" begin="0.5s" fill="freeze"/></rect></clipPath>
+    <clipPath id="type"><rect x="300" y="56" width="0" height="80"><animate attributeName="width" values="0;610" dur="1.8s" begin="0.5s" fill="freeze"/></rect></clipPath>
+    <clipPath id="panel"><rect width="1200" height="200" rx="16"/></clipPath>
   </defs>
   <rect width="1200" height="200" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="200" rx="16" fill="url(#grid)"/>
   <rect x="16" y="16" width="1168" height="168" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
 
-  <text x="44" y="50" class="mono dm" font-size="12" letter-spacing="2">note to self</text>
-  <text x="1156" y="50" text-anchor="end" class="mono dm" font-size="12" letter-spacing="2">tick when it works</text>
+  <text x="44" y="48" class="mono dm" font-size="12" letter-spacing="2">note to self</text>
+  <text x="1156" y="48" text-anchor="end" class="mono dm" font-size="12" letter-spacing="2">measured twice</text>
 
   <!-- the sentence types itself, and the dimension line measures it as it goes -->
   <g clip-path="url(#type)">
-    <text x="600" y="92" text-anchor="middle" class="mono tx" font-size="24" textLength="576" lengthAdjust="spacing">teaching machines to see, speak and act</text>
+    <text x="600" y="88" text-anchor="middle" class="mono tx" font-size="24" textLength="576" lengthAdjust="spacing">teaching machines to see, speak and act</text>
     <g stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M312 108V130M888 108V130"/>
-      <path d="M312 119H888"/>
-      <path d="M322 114L312 119L322 124M878 114L888 119L878 124"/>
+      <path d="M312 114V130M888 114V130"/>
+      <path d="M312 122H888"/>
+      <path d="M322 117L312 122L322 127M878 117L888 122L878 127"/>
     </g>
   </g>
-  <rect x="312" y="70" width="3" height="26" fill="#7fd4ff" opacity="0">
+  <rect x="312" y="66" width="3" height="26" fill="#7fd4ff" opacity="0">
     <animate attributeName="x" values="312;888" dur="1.8s" begin="0.5s" fill="freeze"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.9;1" dur="2.4s" begin="0.5s" fill="freeze"/>
   </rect>
+  <text x="904" y="126" class="mono am" font-size="12" opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.75;1" dur="2.4s" begin="0.5s" fill="freeze"/>39 chars &#183; 0 shipped</text>
 
-  <!-- the checklist -->
-  <rect x="276" y="141" width="18" height="18" rx="3" class="ln2"/>
-  <rect x="276" y="141" width="18" height="18" rx="3" fill="none" stroke="#ffd166" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1150;0.1200;0.1800;0.1900;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></rect>
-  <path d="M280 150l4 5l7-10" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1350;0.1400;0.9400;0.9800;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></path>
-  <text x="312" y="156" class="mono tx" font-size="16">see</text>
-  <rect x="381" y="141" width="18" height="18" rx="3" class="ln2"/>
-  <rect x="381" y="141" width="18" height="18" rx="3" fill="none" stroke="#ffd166" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2550;0.2600;0.3200;0.3300;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></rect>
-  <path d="M385 150l4 5l7-10" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2750;0.2800;0.9400;0.9800;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></path>
-  <text x="417" y="156" class="mono tx" font-size="16">speak</text>
-  <rect x="505" y="141" width="18" height="18" rx="3" class="ln2"/>
-  <rect x="505" y="141" width="18" height="18" rx="3" fill="none" stroke="#ffd166" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3950;0.4000;0.4600;0.4700;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></rect>
-  <path d="M509 150l4 5l7-10" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.4150;0.4200;0.9400;0.9800;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></path>
-  <text x="541" y="156" class="mono tx" font-size="16">act</text>
-  <rect x="610" y="141" width="18" height="18" rx="3" class="ln2"/>
-  <rect x="610" y="141" width="18" height="18" rx="3" fill="none" stroke="#ffd166" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5350;0.5400;0.9400;0.9500;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></rect>
-  <path d="M614 150l4 5l7-10" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0;1;1;0;0" keyTimes="0.0000;0.5550;0.5600;0.7000;0.7120;0.8150;0.8200;0.9400;0.9800;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></path>
-  <text x="646" y="156" class="mono tx" font-size="16">myself</text>
-  <text x="736" y="156" class="mono am" font-size="15">still training myself</text>
-  <!-- clicks -->
-  <circle cx="285" cy="150" r="2" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0"><animate attributeName="r" values="2;2;16;16" keyTimes="0.0000;0.1400;0.1900;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0.0000;0.1400;0.1900;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <circle cx="390" cy="150" r="2" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0"><animate attributeName="r" values="2;2;16;16" keyTimes="0.0000;0.2800;0.3300;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0.0000;0.2800;0.3300;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <circle cx="514" cy="150" r="2" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0"><animate attributeName="r" values="2;2;16;16" keyTimes="0.0000;0.4200;0.4700;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0.0000;0.4200;0.4700;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <circle cx="619" cy="150" r="2" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0"><animate attributeName="r" values="2;2;16;16" keyTimes="0.0000;0.5600;0.6100;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0.0000;0.5600;0.6100;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <circle cx="619" cy="150" r="2" fill="none" stroke="#ffd166" stroke-width="1.5" opacity="0"><animate attributeName="r" values="2;2;16;16" keyTimes="0.0000;0.8200;0.8700;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0.0000;0.8200;0.8700;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <!-- a cursor that does the ticking -->
-  <g opacity="0">
-    <animateTransform attributeName="transform" type="translate" values="700 178;295 145;295 145;400 145;400 145;524 145;524 145;629 145;629 145;700 178" keyTimes="0.0000;0.1200;0.1800;0.2600;0.3200;0.4000;0.4600;0.5400;0.9400;1.0000" dur="10s" begin="3.2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.9400;0.9800;1" dur="10s" begin="3.2s" repeatCount="indefinite"/>
-    <path d="M0 0V17L4.6 12.8L7.8 20L10.6 18.8L7.4 11.6H13.2Z" fill="#ffd166" stroke="#0a1826" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- the three verbs light up in turn, then the note resets -->
+  <text x="622.2" y="88" class="mono am" font-size="24" textLength="44.3" lengthAdjust="spacing" opacity="0">see<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0556;0.0944;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></text>
+  <path d="M622.2 97H666.5" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="44.3" stroke-dashoffset="44.3"><animate attributeName="stroke-dashoffset" values="44.3;44.3;0;0;44.3;44.3" keyTimes="0.0000;0.0556;0.1056;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></path>
+  <text x="696.0" y="88" class="mono am" font-size="24" textLength="73.8" lengthAdjust="spacing" opacity="0">speak<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1778;0.2167;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></text>
+  <path d="M696.0 97H769.8" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="73.8" stroke-dashoffset="73.8"><animate attributeName="stroke-dashoffset" values="73.8;73.8;0;0;73.8;73.8" keyTimes="0.0000;0.1778;0.2278;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></path>
+  <text x="843.7" y="88" class="mono am" font-size="24" textLength="44.3" lengthAdjust="spacing" opacity="0">act<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3000;0.3389;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></text>
+  <path d="M843.7 97H888.0" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="44.3" stroke-dashoffset="44.3"><animate attributeName="stroke-dashoffset" values="44.3;44.3;0;0;44.3;44.3" keyTimes="0.0000;0.3000;0.3500;0.7778;0.8333;1.0000" dur="9s" begin="3.4s" repeatCount="indefinite"/></path>
+  <!-- still training myself -->
+  <circle cx="486" cy="156.5" r="4" fill="#ffd166">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;3;4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="609" y="162" text-anchor="middle" class="mono am" font-size="16">still training myself</text>
+
+  <!-- a slow light pass over the sheet -->
+  <g clip-path="url(#panel)">
+    <rect x="-360" y="-120" width="240" height="440" fill="url(#sweep)" transform="rotate(14 600 100)">
+      <animate attributeName="x" values="-360;1300" dur="9s" begin="3.4s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>

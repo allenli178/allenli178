@@ -37,10 +37,14 @@
   <path d="M68 96H302A8 8 0 0 1 310 104V266A8 8 0 0 1 302 274H68A8 8 0 0 1 60 266V104A8 8 0 0 1 68 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.0455;0.3182;1" dur="2.2s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2045;0.3864;1" dur="2.2s" fill="freeze"/>
     <text x="76" y="122" class="mono am" font-size="12" letter-spacing="1.5">daily driver</text>
-    <g transform="translate(185 162)" class="ln2"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-      <circle r="24"/><circle r="10"/>
-      <path d="M0 -24V-35M0 24V35M-24 0H-35M24 0H35M-17 -17L-25 -25M17 -17L25 -25M-17 17L-25 25M17 17L25 25"/>
-    </g></g>
+    <g transform="translate(185 162)">
+      <g class="ln2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        <path d="M-4.96 -25.52L-3.85 -33.78L3.85 -33.78L4.96 -25.52L14.54 -21.55L21.17 -26.61L26.61 -21.17L21.55 -14.54L25.52 -4.96L33.78 -3.85L33.78 3.85L25.52 4.96L21.55 14.54L26.61 21.17L21.17 26.61L14.54 21.55L4.96 25.52L3.85 33.78L-3.85 33.78L-4.96 25.52L-14.54 21.55L-21.17 26.61L-26.61 21.17L-21.55 14.54L-25.52 4.96L-33.78 3.85L-33.78 -3.85L-25.52 -4.96L-21.55 -14.54L-26.61 -21.17L-21.17 -26.61L-14.54 -21.55Z"/>
+        <circle r="17.5"/>
+        <circle cx="8.23" cy="-19.86" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="19.86" cy="-8.23" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="19.86" cy="8.23" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="8.23" cy="19.86" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="-8.23" cy="19.86" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="-19.86" cy="8.23" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="-19.86" cy="-8.23" r="1.9" fill="#7fd4ff" stroke="none"/><circle cx="-8.23" cy="-19.86" r="1.9" fill="#7fd4ff" stroke="none"/>
+      </g>
+      <path d="M-6.5 -9.5V9.5M-6.5 -9.5H1.2A5 5 0 0 1 1.2 0.5H-6.5M0.4 0.5L6.5 9.5" fill="none" stroke="#7fd4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
     <text x="185" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">RUST</text>
     <text x="185" y="258" text-anchor="middle" class="mono dm" font-size="13">systems · bevy · tauri</text>
   </g>
