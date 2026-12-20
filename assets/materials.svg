@@ -91,4 +91,11 @@
   <rect x="620" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="5.0s" repeatCount="indefinite"/></rect>
   <rect x="900" y="96" width="250" height="178" rx="8" fill="none" stroke="#ffd166" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;0.85;0;0" keyTimes="0;0.18;0.5;1" dur="5.2s" begin="6.3s" repeatCount="indefinite"/></rect>
   <text x="60" y="304" class="mono dm" font-size="14">all four in active use · none of them borrowed</text>
+  <!-- redline -->
+  <defs><clipPath id="wr"><rect x="770" y="288" width="0" height="30"><animate attributeName="width" values="0;390" dur="1.7s" begin="3.6s" fill="freeze"/></rect></clipPath></defs>
+  <g clip-path="url(#wr)">
+    <text x="1150" y="306" text-anchor="end" class="mono" font-size="14" fill="#ff6b6b" font-style="italic" transform="rotate(-1.2 1150 306)">the newest one is still on the learning curve</text>
+    <path d="M1040 296C1044 290 1044 284 1040 278" fill="none" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1034 285L1040 277L1046 285" fill="none" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
