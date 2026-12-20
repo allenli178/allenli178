@@ -37,22 +37,22 @@
   <path d="M68 96H302A8 8 0 0 1 310 104V266A8 8 0 0 1 302 274H68A8 8 0 0 1 60 266V104A8 8 0 0 1 68 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.0455;0.3182;1" dur="2.2s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2045;0.3864;1" dur="2.2s" fill="freeze"/>
     <text x="76" y="122" class="mono am" font-size="12" letter-spacing="1.5">daily driver</text>
-    <g transform="translate(185 162)" class="ln2">
+    <g transform="translate(185 162)" class="ln2"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
       <circle r="24"/><circle r="10"/>
       <path d="M0 -24V-35M0 24V35M-24 0H-35M24 0H35M-17 -17L-25 -25M17 -17L25 -25M-17 17L-25 25M17 17L25 25"/>
-    </g>
+    </g></g>
     <text x="185" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">RUST</text>
     <text x="185" y="258" text-anchor="middle" class="mono dm" font-size="13">systems · bevy · tauri</text>
   </g>
   <path d="M348 96H582A8 8 0 0 1 590 104V266A8 8 0 0 1 582 274H348A8 8 0 0 1 340 266V104A8 8 0 0 1 348 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.1273;0.4000;1" dur="2.2s" fill="freeze"/></path>
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2864;0.4682;1" dur="2.2s" fill="freeze"/>
     <text x="356" y="122" class="mono am" font-size="12" letter-spacing="1.5">research mode</text>
-    <g transform="translate(465 162)" class="ln2">
+    <g transform="translate(465 162)" class="ln2"><g><animateTransform attributeName="transform" type="scale" values="1 1;1.08 1.08;1 1" dur="3.4s" repeatCount="indefinite"/>
       <rect x="-27" y="-31" width="35" height="35" rx="11"/>
       <rect x="-8" y="-4" width="35" height="35" rx="11"/>
       <circle cx="-16" cy="-20" r="3.2" fill="#7fd4ff" stroke="none"/>
       <circle cx="16" cy="20" r="3.2" fill="#7fd4ff" stroke="none"/>
-    </g>
+    </g></g>
     <text x="465" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">PYTHON</text>
     <text x="465" y="258" text-anchor="middle" class="mono dm" font-size="13">research · agents · tooling</text>
   </g>
@@ -62,6 +62,7 @@
     <g transform="translate(745 162)">
       <rect x="-31" y="-31" width="62" height="62" rx="11" class="ln2"/>
       <text x="24" y="24" text-anchor="end" class="mono cy" font-size="27" font-weight="700">TS</text>
+      <rect x="26" y="7" width="4" height="17" fill="#ffd166"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
     </g>
     <text x="745" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">TYPESCRIPT</text>
     <text x="745" y="258" text-anchor="middle" class="mono dm" font-size="13">web · mcp · wasm</text>
@@ -70,6 +71,8 @@
   <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4500;0.6318;1" dur="2.2s" fill="freeze"/>
     <text x="916" y="122" class="mono am" font-size="12" letter-spacing="1.5">just arrived</text>
     <image x="989" y="126" width="72" height="72" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAERElEQVR42u2bTYwMQRTHf90zNkuCFfHNImJtBAkOIpE4ICGshLgIJ66O7u4SR3cH3CSERHzF10lCiF3CCiJMrI/sstbH7s50O9SrbKVSM7vzYc3svko601PV3dP16/deven6V3SiK0VL8RIrAgWkgBSQAlJACkgBKSAttQQUyTbhS7bC81IHsAvL1ife90kHqAX47oAoZWkZr86Fl040QBmgAJwG1gHfgLfAG6AXeCjtL4A/wCCQHwVgXM8WWKkFTQPWyP6WQPsXYAjoBj4BOaAT+AU8kbacwCuMEWA6yrF1BaggTznvBXrbmTnyfVHg3ES218CAWJ+1wEfAsFjgL2kvVDjwpLWwwmwVo1gsLpcpEsTTQJyxMSkGVkndxsD5feKir2R/ALgKnHOsyYcSywNL6sGCqkkD0kCQdmFGwCypXyCfD4CpzrXdh5R3rBKgXayvX2JkXQLy3ckH526JfLr30gvcBy4D14APziBhr5s6114P7AV2y/6guOozYI+Aiipxt+w4JKLxGEZGC+U2cBG4CfQ4xzR5AT0GNkjnO2Q/1K9NQHO9WZB1k2HgENAqQbsVaBNXWSnHfAHuiqXckhEvFFeGpG4zsA/YCaz1fjfvjXiRxK60Xl0sAa5LQunHp1b57PPaM1JfcIb17cBhYAewsAiUONCXqBb/Nf+1i80EfsqNFpzY8S7gYok3pFtLmC8Q7wBLxWXaxe2m1GseVE6+ZJ9yEhjhSiV/1jXOyua63jzgIHBKrp9tVECUyJHK+XsTOefFwEeJXzS6BdXKCglk61PQF2Y1s0J9o6iAFJACUkAKSAFpUUAKSAEpIAWkgBSQAtKigBSQAlJACogqlCWRzmoQnPaxgojhiQrInzhMy5z2acLMts6ZCIAy8htWhBASVfmSFtf9E+AIRg+5BJgLzMCIH7Lj0Yd/DehbQMTZxIgI4TNG7BSCZa3tM2ZOfhswneLihYYDFGH0O8ulY6sFTAuwTKwlB9wALgH3MKowfwb1imzTMILRDmAXsMK5fzvHH3tCqarleFGZa1atDPgCsF/2MzUC+gGjJruMUZf1elY35HxvxoijOmRrKxG/FmPEWBUpzOJxkODlGVGHuRKY1GlPpCNHMQqzZ8B54AAw24FjRaN/MMKr4xKftgIngS65bj9Ge3RXjm0oCwoJN906XwxVwEjzzjCicnVdMO898DUYpdpgPYs4i8mA3YBaKtH7KnlOl1hADyOyOl9XFHmwngZEWP9lMUviSOXc/CYeRQZsRVXd4jpdAiDnAHkuxw2M8V4K3j3UREReDSCb2zQVae8RC+iUeNCNUdP3CYRh4P0YY2RUxlKEmstiKgX0HXiM0R92Sq6Sk+D6G3jpqVMrXcySQGMtZrFP8BjwowKddOpB+C8LVMbDgn6MAiAtorRnsiyoi7x/1vo+qEguoy/M0DeKWhSQAlJACkgBKSAFNCnLX/EdRp5PAcLnAAAAAElFTkSuQmCC"/>
+    <path d="M1072 125L1074.7 131.3L1081 134L1074.7 136.7L1072 143L1069.3 136.7L1063 134L1069.3 131.3Z" fill="#ffd166"><animate attributeName="opacity" values="1;0.15;1" dur="1.9s" repeatCount="indefinite"/></path>
+    <path d="M976 173L978.1 177.9L983 180L978.1 182.1L976 187L973.9 182.1L969 180L973.9 177.9Z" fill="#7fd4ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite"/></path>
     <text x="1025" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">CANGJIE</text>
     <text x="1025" y="258" text-anchor="middle" class="mono dm" font-size="13">newest in the shop</text>
   </g>

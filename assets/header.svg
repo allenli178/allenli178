@@ -44,6 +44,14 @@
   <text x="48" y="224" class="mono tx" font-size="18">AI grad student</text>
   <text x="48" y="248" class="mono dm" font-size="14">still pretraining</text>
 
+  <!-- the run that never quite finishes -->
+  <rect x="48" y="258" width="176" height="6" rx="3" fill="none" stroke="#4d7f9e" stroke-width="1.2"/>
+  <rect x="49.5" y="259.5" width="0" height="3" rx="1.5" fill="#ffd166">
+    <animate attributeName="width" values="0;168;170;171" keyTimes="0;0.55;0.85;1" dur="7s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" begin="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="236" y="265" class="mono dm" font-size="12">eta: soon</text>
+
   <g fill="none" stroke="#7fd4ff" stroke-opacity="0.45" stroke-width="1.5">
     <rect x="44" y="274" width="280" height="84"/>
     <path d="M184 274V358M44 316H324"/>

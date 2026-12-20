@@ -1,10 +1,3 @@
-<!--
-  YuYan / allenli178 · profile README
-  An engineering drawing set where I'm the thing being drafted.
-  Every visual is hand-written SVG in ./assets/.
-  Third-party bits: shields.io badges + GitHub stats cards.
--->
-
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="YuYan — AI grad student · LLM · Multimodal · Embodied AI" />
 </p>
@@ -12,11 +5,6 @@
 <p align="center">
   <img src="./assets/tagline.svg" width="100%" alt="teaching machines to see, speak and act — still training myself" />
 </p>
-
-<p align="center">
-  <img src="./assets/subject.svg" width="100%" alt="the subject — perception, language, action, with a few redline notes" />
-</p>
-
 
 
 <p align="center">
@@ -43,9 +31,9 @@
 </table>
 
 <p align="center">
-  <a href="mailto:allenli178@qq.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://YOUR-BLOG.example.com"><img src="https://img.shields.io/badge/Blog-B92482?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
-  <a href="https://github.com/allenli178"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:allenli178@qq.com"><img src="https://img.shields.io/badge/Email-0d2233?style=for-the-badge&logo=gmail&logoColor=ffd166" alt="Email" /></a>
+  <a href="https://YOUR-BLOG.example.com"><img src="https://img.shields.io/badge/Blog-0d2233?style=for-the-badge&logo=hashnode&logoColor=ffd166" alt="Blog" /></a>
+  <a href="https://github.com/allenli178"><img src="https://img.shields.io/badge/GitHub-0d2233?style=for-the-badge&logo=github&logoColor=ffd166" alt="GitHub" /></a>
 </p>
 
 <p align="center">
