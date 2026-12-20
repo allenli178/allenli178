@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="YuYan — AI grad student · research route: tokens (speak) → pixels (see) → actions (act)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1826"/>
+      <stop offset="1" stop-color="#0d2233"/>
+    </linearGradient>
+    <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fd4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100" fill="none" stroke="#7fd4ff" stroke-opacity="0.035"/>
+      <path d="M100 0H0V100" fill="none" stroke="#7fd4ff" stroke-opacity="0.085"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#7fd4ff" fill-opacity="0.10"/>
+      <path d="M0 0V9" stroke="#7fd4ff" stroke-width="2.4"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .ln { fill: none; stroke: #7fd4ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ln2 { fill: none; stroke: #7fd4ff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .diml { fill: none; stroke: #4d7f9e; stroke-width: 1.5; }
+      .cy { fill: #7fd4ff; }
+      .am { fill: #ffd166; }
+      .tx { fill: #d6ecf7; }
+      .dm { fill: #4d7f9e; }
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="16" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1168" height="368" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">SHEET 00 — COVER</text>
+  <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">profile · allenli178</text>
+  <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
+
+
+  <!-- left column: identity -->
+  <text x="48" y="112" class="mono dm" font-size="16">$ whoami</text>
+  <rect x="142" y="99" width="9" height="17" fill="#7fd4ff">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="44" y="188" class="mono" font-size="62" font-weight="700" fill="url(#ng)">YuYan</text>
+  <text x="48" y="224" class="mono tx" font-size="18">AI grad student</text>
+  <text x="48" y="248" class="mono dm" font-size="14">still pretraining</text>
+
+  <g fill="none" stroke="#7fd4ff" stroke-opacity="0.45" stroke-width="1.5">
+    <rect x="44" y="274" width="280" height="84"/>
+    <path d="M184 274V358M44 316H324"/>
+  </g>
+  <text x="56" y="292" class="mono dm" font-size="10" letter-spacing="1.5">SHEET</text>
+  <text x="56" y="309" class="mono cy" font-size="14">00 / 05</text>
+  <text x="196" y="292" class="mono dm" font-size="10" letter-spacing="1.5">DRAWN BY</text>
+  <text x="196" y="309" class="mono cy" font-size="14">YuYan</text>
+  <text x="56" y="334" class="mono dm" font-size="10" letter-spacing="1.5">REV</text>
+  <text x="56" y="351" class="mono cy" font-size="14">0.42</text>
+  <text x="196" y="334" class="mono dm" font-size="10" letter-spacing="1.5">STATUS</text>
+  <text x="196" y="351" class="mono cy" font-size="14">pretraining</text>
+  <circle cx="298" cy="346" r="4" fill="#ffd166">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M366 92V356" class="diml" stroke-dasharray="6 6" stroke-opacity="0.6"/>
+
+  <!-- right: research route -->
+  <path d="M444 190A56 56 0 1 0 556 190A56 56 0 1 0 444 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.0625;0.3125;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2292;0.3958;1" dur="2.4s" fill="freeze"/>
+    <text x="500" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SPEAK</text>
+    <text x="500" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">TOKENS</text>
+    <text x="500" y="308" text-anchor="middle" class="mono dm" font-size="14">large language models</text>
+  </g>
+  <path d="M714 190A56 56 0 1 0 826 190A56 56 0 1 0 714 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.1875;0.4375;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3542;0.5208;1" dur="2.4s" fill="freeze"/>
+    <text x="770" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">SEE</text>
+    <text x="770" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">PIXELS</text>
+    <text x="770" y="308" text-anchor="middle" class="mono dm" font-size="14">multimodal</text>
+  </g>
+  <path d="M984 190A56 56 0 1 0 1096 190A56 56 0 1 0 984 190Z" class="ln" stroke-dasharray="353.9" fill="#7fd4ff" fill-opacity="0.04"><animate attributeName="stroke-dashoffset" values="353.9;353.9;0;0" keyTimes="0;0.3125;0.5625;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4792;0.6458;1" dur="2.4s" fill="freeze"/>
+    <text x="1040" y="116" text-anchor="middle" class="mono am" font-size="13" letter-spacing="3">ACT</text>
+    <text x="1040" y="284" text-anchor="middle" class="mono cy" font-size="23" font-weight="700" letter-spacing="2">ACTIONS</text>
+    <text x="1040" y="308" text-anchor="middle" class="mono dm" font-size="14">embodied AI</text>
+  </g>
+
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3125;0.4792;1" dur="2.4s" fill="freeze"/>
+    <path d="M472 176H528M472 190H528M472 204H500" class="ln" style="stroke-width:3"/>
+    <rect x="508" y="197" width="10" height="13" fill="#7fd4ff">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4375;0.6042;1" dur="2.4s" fill="freeze"/>
+    <rect x="744" y="164" width="14" height="14" rx="2" class="ln2"/>
+    <rect x="763" y="164" width="14" height="14" rx="2" class="ln2"/>
+    <rect x="782" y="164" width="14" height="14" rx="2" class="ln2" fill="#7fd4ff" fill-opacity="0.55"/>
+    <rect x="744" y="183" width="14" height="14" rx="2" class="ln2"/>
+    <rect x="763" y="183" width="14" height="14" rx="2" class="ln2" fill="#7fd4ff" fill-opacity="0.55"/>
+    <rect x="782" y="183" width="14" height="14" rx="2" class="ln2"/>
+    <rect x="744" y="202" width="14" height="14" rx="2" class="ln2" fill="#7fd4ff" fill-opacity="0.55"/>
+    <rect x="763" y="202" width="14" height="14" rx="2" class="ln2"/>
+    <rect x="782" y="202" width="14" height="14" rx="2" class="ln2"/>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5625;0.7292;1" dur="2.4s" fill="freeze"/>
+    <g transform="translate(1040 162)">
+      <rect x="-13" y="-6" width="26" height="12" rx="3" class="ln2"/>
+      <path d="M0 6V16" class="ln2"/>
+      <g transform="translate(0 16)">
+        <path d="M0 0C-28 4-28 32-9 42" class="ln2"><animateTransform attributeName="transform" type="rotate" values="0;-7;0" dur="2.8s" repeatCount="indefinite"/></path>
+        <path d="M0 0C28 4 28 32 9 42" class="ln2"><animateTransform attributeName="transform" type="rotate" values="0;7;0" dur="2.8s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+    <rect x="1032" y="196" width="16" height="16" rx="2" fill="none" stroke="#ffd166" stroke-width="2"/>
+  </g>
+
+  <path d="M556 190H702" class="diml" stroke-dasharray="148.0" stroke="#7fd4ff" stroke-opacity="0.65"><animate attributeName="stroke-dashoffset" values="148.0;148.0;0;0" keyTimes="0;0.2917;0.5000;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3958;0.5208;1" dur="2.4s" fill="freeze"/><path d="M702 183L714 190L702 197" class="ln2"/></g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4167;0.5833;1" dur="2.4s" fill="freeze"/>
+    <circle r="4" fill="#ffd166"><animateMotion dur="1.7s" repeatCount="indefinite" path="M556 190H714"/></circle>
+    <circle r="4" fill="#7fd4ff"><animateMotion dur="1.7s" begin="-0.85s" repeatCount="indefinite" path="M556 190H714"/></circle>
+  </g>
+  <path d="M826 190H972" class="diml" stroke-dasharray="148.0" stroke="#7fd4ff" stroke-opacity="0.65"><animate attributeName="stroke-dashoffset" values="148.0;148.0;0;0" keyTimes="0;0.2917;0.5000;1" dur="2.4s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3958;0.5208;1" dur="2.4s" fill="freeze"/><path d="M972 183L984 190L972 197" class="ln2"/></g>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4167;0.5833;1" dur="2.4s" fill="freeze"/>
+    <circle r="4" fill="#ffd166"><animateMotion dur="1.7s" repeatCount="indefinite" path="M826 190H984"/></circle>
+    <circle r="4" fill="#7fd4ff"><animateMotion dur="1.7s" begin="-0.85s" repeatCount="indefinite" path="M826 190H984"/></circle>
+  </g>
+
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6250;0.8333;1" dur="2.4s" fill="freeze"/><path d="M444 319V341M1096 319V341" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M444 330H1096" stroke="#ffd166" stroke-width="1.5" fill="none"/><path d="M454 325L444 330L454 335M1086 325L1096 330L1086 335" stroke="#ffd166" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="770.0" y="356" text-anchor="middle" class="mono am" font-size="14">research route · 3 modalities · 1 grad student</text></g>
+
+</svg>

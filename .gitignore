@@ -1,0 +1,5 @@
+# WorkBuddy local data
+.workbuddy/
+
+# tool-generated artifacts
+*.miora

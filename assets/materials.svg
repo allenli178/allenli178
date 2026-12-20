@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="figure 2: materials — Rust, Python, TypeScript, Cangjie">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1826"/>
+      <stop offset="1" stop-color="#0d2233"/>
+    </linearGradient>
+    <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7fd4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100" fill="none" stroke="#7fd4ff" stroke-opacity="0.035"/>
+      <path d="M100 0H0V100" fill="none" stroke="#7fd4ff" stroke-opacity="0.085"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#7fd4ff" fill-opacity="0.10"/>
+      <path d="M0 0V9" stroke="#7fd4ff" stroke-width="2.4"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .ln { fill: none; stroke: #7fd4ff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ln2 { fill: none; stroke: #7fd4ff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .diml { fill: none; stroke: #4d7f9e; stroke-width: 1.5; }
+      .cy { fill: #7fd4ff; }
+      .am { fill: #ffd166; }
+      .tx { fill: #d6ecf7; }
+      .dm { fill: #4d7f9e; }
+    </style>
+  </defs>
+  <rect width="1200" height="330" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="16" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1168" height="298" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">FIG. 2 — MATERIALS</text>
+  <text x="1156" y="54" text-anchor="end" class="mono dm" font-size="14">bill of materials</text>
+  <path d="M44 70H1156" class="diml" stroke-opacity="0.55"/>
+
+  <path d="M68 96H302A8 8 0 0 1 310 104V266A8 8 0 0 1 302 274H68A8 8 0 0 1 60 266V104A8 8 0 0 1 68 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.0455;0.3182;1" dur="2.2s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2045;0.3864;1" dur="2.2s" fill="freeze"/>
+    <text x="76" y="122" class="mono am" font-size="12" letter-spacing="1.5">P/N 01</text>
+    <g transform="translate(185 162)" class="ln2">
+      <circle r="24"/><circle r="10"/>
+      <path d="M0 -24V-35M0 24V35M-24 0H-35M24 0H35M-17 -17L-25 -25M17 -17L25 -25M-17 17L-25 25M17 17L25 25"/>
+    </g>
+    <text x="185" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">RUST</text>
+    <text x="185" y="258" text-anchor="middle" class="mono dm" font-size="13">systems · bevy · tauri</text>
+  </g>
+  <path d="M348 96H582A8 8 0 0 1 590 104V266A8 8 0 0 1 582 274H348A8 8 0 0 1 340 266V104A8 8 0 0 1 348 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.1273;0.4000;1" dur="2.2s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2864;0.4682;1" dur="2.2s" fill="freeze"/>
+    <text x="356" y="122" class="mono am" font-size="12" letter-spacing="1.5">P/N 02</text>
+    <g transform="translate(465 162)" class="ln2">
+      <rect x="-27" y="-31" width="35" height="35" rx="11"/>
+      <rect x="-8" y="-4" width="35" height="35" rx="11"/>
+      <circle cx="-16" cy="-20" r="3.2" fill="#7fd4ff" stroke="none"/>
+      <circle cx="16" cy="20" r="3.2" fill="#7fd4ff" stroke="none"/>
+    </g>
+    <text x="465" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">PYTHON</text>
+    <text x="465" y="258" text-anchor="middle" class="mono dm" font-size="13">research · agents · tooling</text>
+  </g>
+  <path d="M628 96H862A8 8 0 0 1 870 104V266A8 8 0 0 1 862 274H628A8 8 0 0 1 620 266V104A8 8 0 0 1 628 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.2091;0.4818;1" dur="2.2s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3682;0.5500;1" dur="2.2s" fill="freeze"/>
+    <text x="636" y="122" class="mono am" font-size="12" letter-spacing="1.5">P/N 03</text>
+    <g transform="translate(745 162)">
+      <rect x="-31" y="-31" width="62" height="62" rx="11" class="ln2"/>
+      <text x="24" y="24" text-anchor="end" class="mono cy" font-size="27" font-weight="700">TS</text>
+    </g>
+    <text x="745" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">TYPESCRIPT</text>
+    <text x="745" y="258" text-anchor="middle" class="mono dm" font-size="13">web · mcp · wasm</text>
+  </g>
+  <path d="M908 96H1142A8 8 0 0 1 1150 104V266A8 8 0 0 1 1142 274H908A8 8 0 0 1 900 266V104A8 8 0 0 1 908 96Z" class="diml" stroke-dasharray="844.3" stroke="#7fd4ff" stroke-opacity="0.45" fill="#7fd4ff" fill-opacity="0.035"><animate attributeName="stroke-dashoffset" values="844.3;844.3;0;0" keyTimes="0;0.2909;0.5636;1" dur="2.2s" fill="freeze"/></path>
+  <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4500;0.6318;1" dur="2.2s" fill="freeze"/>
+    <text x="916" y="122" class="mono am" font-size="12" letter-spacing="1.5">P/N 04</text>
+    <image x="989" y="126" width="72" height="72" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAERElEQVR42u2bTYwMQRTHf90zNkuCFfHNImJtBAkOIpE4ICGshLgIJ66O7u4SR3cH3CSERHzF10lCiF3CCiJMrI/sstbH7s50O9SrbKVSM7vzYc3svko601PV3dP16/deven6V3SiK0VL8RIrAgWkgBSQAlJACkgBKSAttQQUyTbhS7bC81IHsAvL1ife90kHqAX47oAoZWkZr86Fl040QBmgAJwG1gHfgLfAG6AXeCjtL4A/wCCQHwVgXM8WWKkFTQPWyP6WQPsXYAjoBj4BOaAT+AU8kbacwCuMEWA6yrF1BaggTznvBXrbmTnyfVHg3ES218CAWJ+1wEfAsFjgL2kvVDjwpLWwwmwVo1gsLpcpEsTTQJyxMSkGVkndxsD5feKir2R/ALgKnHOsyYcSywNL6sGCqkkD0kCQdmFGwCypXyCfD4CpzrXdh5R3rBKgXayvX2JkXQLy3ckH526JfLr30gvcBy4D14APziBhr5s6114P7AV2y/6guOozYI+Aiipxt+w4JKLxGEZGC+U2cBG4CfQ4xzR5AT0GNkjnO2Q/1K9NQHO9WZB1k2HgENAqQbsVaBNXWSnHfAHuiqXckhEvFFeGpG4zsA/YCaz1fjfvjXiRxK60Xl0sAa5LQunHp1b57PPaM1JfcIb17cBhYAewsAiUONCXqBb/Nf+1i80EfsqNFpzY8S7gYok3pFtLmC8Q7wBLxWXaxe2m1GseVE6+ZJ9yEhjhSiV/1jXOyua63jzgIHBKrp9tVECUyJHK+XsTOefFwEeJXzS6BdXKCglk61PQF2Y1s0J9o6iAFJACUkAKSAFpUUAKSAEpIAWkgBSQAtKigBSQAlJACogqlCWRzmoQnPaxgojhiQrInzhMy5z2acLMts6ZCIAy8htWhBASVfmSFtf9E+AIRg+5BJgLzMCIH7Lj0Yd/DehbQMTZxIgI4TNG7BSCZa3tM2ZOfhswneLihYYDFGH0O8ulY6sFTAuwTKwlB9wALgH3MKowfwb1imzTMILRDmAXsMK5fzvHH3tCqarleFGZa1atDPgCsF/2MzUC+gGjJruMUZf1elY35HxvxoijOmRrKxG/FmPEWBUpzOJxkODlGVGHuRKY1GlPpCNHMQqzZ8B54AAw24FjRaN/MMKr4xKftgIngS65bj9Ge3RXjm0oCwoJN906XwxVwEjzzjCicnVdMO898DUYpdpgPYs4i8mA3YBaKtH7KnlOl1hADyOyOl9XFHmwngZEWP9lMUviSOXc/CYeRQZsRVXd4jpdAiDnAHkuxw2M8V4K3j3UREReDSCb2zQVae8RC+iUeNCNUdP3CYRh4P0YY2RUxlKEmstiKgX0HXiM0R92Sq6Sk+D6G3jpqVMrXcySQGMtZrFP8BjwowKddOpB+C8LVMbDgn6MAiAtorRnsiyoi7x/1vo+qEguoy/M0DeKWhSQAlJACkgBKSAFNCnLX/EdRp5PAcLnAAAAAElFTkSuQmCC"/>
+    <text x="1025" y="236" text-anchor="middle" class="mono cy" font-size="20" font-weight="700" letter-spacing="2">CANGJIE</text>
+    <text x="1025" y="258" text-anchor="middle" class="mono dm" font-size="13">newest in the shop</text>
+  </g>
+
+  <text x="60" y="304" class="mono dm" font-size="14">qty 4 · all in active production · no external suppliers</text>
+</svg>
