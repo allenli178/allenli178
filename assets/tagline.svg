@@ -81,7 +81,7 @@
     <text x="681.0" y="162" class="mono am" font-size="16" textLength="9.6" lengthAdjust="spacing" opacity="0.5">e<animate attributeName="opacity" values="0.5;1;1;0.5" keyTimes="0;0.22;0.48;1" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></text>
     <text x="690.6" y="162" class="mono am" font-size="16" textLength="9.6" lengthAdjust="spacing" opacity="0.5">l<animate attributeName="opacity" values="0.5;1;1;0.5" keyTimes="0;0.22;0.48;1" dur="2.6s" begin="1.9s" repeatCount="indefinite"/></text>
     <text x="700.2" y="162" class="mono am" font-size="16" textLength="9.6" lengthAdjust="spacing" opacity="0.5">f<animate attributeName="opacity" values="0.5;1;1;0.5" keyTimes="0;0.22;0.48;1" dur="2.6s" begin="2.0s" repeatCount="indefinite"/></text>
-  <rect x="717" y="149" width="8" height="16" fill="#7fd4ff" opacity="0">
+  <rect x="722" y="149" width="8" height="16" fill="#7fd4ff" opacity="0">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="field data — measured by github's api, not by me">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="field data — measured by github's api, not by me">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1826"/>
@@ -15,16 +15,23 @@
       .dm { fill: #4d7f9e; }
     </style>
   </defs>
-  <rect width="1200" height="88" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="88" rx="16" fill="url(#grid)"/>
-  <rect x="16" y="16" width="1168" height="56" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
-  <text x="44" y="48" class="mono am" font-size="15" letter-spacing="2.5">field data</text>
-  <text x="1156" y="48" text-anchor="end" class="mono dm" font-size="14">measured by github's api, not by me</text>
-  <path d="M44 72V72M64 66V72M84 66V72M104 66V72M124 66V72M144 72V72M164 66V72M184 66V72M204 66V72M224 66V72M244 72V72M264 66V72M284 66V72M304 66V72M324 66V72M344 72V72M364 66V72M384 66V72M404 66V72M424 66V72M444 72V72M464 66V72M484 66V72M504 66V72M524 66V72M544 72V72M564 66V72M584 66V72M604 66V72M624 66V72M644 72V72M664 66V72M684 66V72M704 66V72M724 66V72M744 72V72M764 66V72M784 66V72M804 66V72M824 66V72M844 72V72M864 66V72M884 66V72M904 66V72M924 66V72M944 72V72M964 66V72M984 66V72M1004 66V72M1024 66V72M1044 72V72M1064 66V72M1084 66V72M1104 66V72M1124 66V72M1144 72V72" stroke="#4d7f9e" stroke-width="1.2" fill="none"/>
-  <path d="M44 60H1156" stroke="#4d7f9e" stroke-width="1" stroke-opacity="0.5" fill="none"/>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="44 0;1156 0" dur="7s" repeatCount="indefinite"/>
-    <path d="M0 60V72" stroke="#ffd166" stroke-width="1.6" fill="none"/>
-    <path d="M-4.5 54H4.5L0 60Z" fill="#ffd166"/>
+  <rect width="1200" height="150" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="150" rx="16" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1168" height="118" rx="8" fill="none" stroke="#7fd4ff" stroke-opacity="0.28" stroke-width="1.5"/>
+  <g stroke="#ffd166" stroke-width="1.6" fill="none" stroke-opacity="0.7" stroke-linecap="round">
+    <path d="M26 40V26H40"/><path d="M1174 40V26H1160"/>
+    <path d="M26 110V124H40"/><path d="M1174 110V124H1160"/>
   </g>
+  <text x="44" y="54" class="mono am" font-size="15" letter-spacing="2.5">field data</text>
+  <text x="1140" y="54" text-anchor="end" class="mono dm" font-size="14">measured by github's api, not by me</text>
+
+  <path d="M44 100V112M64 106V112M84 106V112M104 106V112M124 106V112M144 100V112M164 106V112M184 106V112M204 106V112M224 106V112M244 100V112M264 106V112M284 106V112M304 106V112M324 106V112M344 100V112M364 106V112M384 106V112M404 106V112M424 106V112M444 100V112M464 106V112M484 106V112M504 106V112M524 106V112M544 100V112M564 106V112M584 106V112M604 106V112M624 106V112M644 100V112M664 106V112M684 106V112M704 106V112M724 106V112M744 100V112M764 106V112M784 106V112M804 106V112M824 106V112M844 100V112M864 106V112M884 106V112M904 106V112M924 106V112M944 100V112M964 106V112M984 106V112M1004 106V112M1024 106V112M1044 100V112M1064 106V112M1084 106V112M1104 106V112M1124 106V112" stroke="#4d7f9e" stroke-width="1.2" fill="none"/>
+  <path d="M44 112H1140" stroke="#4d7f9e" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="44 0;1140 0" dur="7s" repeatCount="indefinite"/>
+    <path d="M0 100V112" stroke="#ffd166" stroke-width="1.6" fill="none"/>
+    <path d="M-4.5 94H4.5L0 100Z" fill="#ffd166"/>
+  </g>
+  <text x="44" y="132" class="mono dm" font-size="12">ticks are arbitrary. the numbers are not.</text>
+
 </svg>

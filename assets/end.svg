@@ -54,6 +54,16 @@
     <text x="48" y="148" class="mono dm" font-size="13">drawn by hand, by YuYan &#183; still pretraining</text>
   </g>
 
+  <!-- signed, in the only handwriting available -->
+  <g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.9s" fill="freeze"/>
+    <text x="492" y="76" class="mono dm" font-size="10" letter-spacing="1.5">SIGNED</text>
+    <path d="M492 126H612" stroke="#4d7f9e" stroke-width="1.2" stroke-opacity="0.7" fill="none"/>
+    <text x="492" y="144" class="mono dm" font-size="11">approved by nobody</text>
+  </g>
+  <defs><clipPath id="sg"><rect x="486" y="84" width="0" height="42"><animate attributeName="width" values="0;136" dur="1.3s" begin="2.1s" fill="freeze"/></rect></clipPath></defs>
+  <g clip-path="url(#sg)">
+    <path d="M494 118C500 90 510 86 512 102C514 118 518 120 524 106C530 92 536 94 536 110C536 122 546 118 552 106C558 94 564 98 566 112C568 124 580 120 590 110C596 104 602 108 608 114" fill="none" stroke="#7fd4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
   <!-- audio modality, still speaking -->
   <text x="644" y="48" class="mono dm" font-size="12" letter-spacing="1.5">audio · still speaking</text>
   <text x="644" y="152" class="mono dm" font-size="12">p.s. the blog badge is a placeholder. so is the blog.</text>
