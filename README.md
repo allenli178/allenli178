@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  <img src="./assets/materials.svg" width="100%" alt="materials — Rust, Python, TypeScript, Cangjie" />
+  <img src="./assets/materials.svg" width="100%" alt="materials — Rust, Python, TypeScript, Cangjie, MoonBit" />
 </p>
 
 <p align="center">
